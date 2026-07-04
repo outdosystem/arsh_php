@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Restaurant login background</title>
+  <desc id="desc">A dark premium restaurant background pattern.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="48%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="910" cy="145" r="270" fill="url(#glow)"/>
+  <circle cx="180" cy="640" r="240" fill="url(#glow)" opacity=".55"/>
+  <g fill="none" stroke="#f8fafc" stroke-opacity=".08" stroke-width="2">
+    <path d="M80 120h210M80 170h170M80 220h230"/>
+    <path d="M900 500c60-70 145-70 205 0"/>
+    <circle cx="1000" cy="540" r="100"/>
+    <path d="M990 420v240M1030 420v240M820 420c55 55 55 150 0 205v35"/>
+  </g>
+</svg>
